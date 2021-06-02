@@ -22,3 +22,8 @@
 
 ![About](https://user-images.githubusercontent.com/56133783/120438134-9a8b4680-c39e-11eb-96f4-fe2d87a180c6.png)
 
+<h1 align="center">Configuration Variables</h1>
+
+![image](https://user-images.githubusercontent.com/56133783/120445440-3d938e80-c3a6-11eb-9af3-b99f769bd68c.png)
+
+
