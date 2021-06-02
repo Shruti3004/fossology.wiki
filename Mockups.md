@@ -10,7 +10,7 @@
 
 <h1 align="center">Search</h1>
 
-![Search](https://user-images.githubusercontent.com/56133783/120437334-9579c780-c39d-11eb-87f5-427b974a8694.png)
+![image](https://user-images.githubusercontent.com/56133783/120517607-4019d680-c3ee-11eb-8047-1b0af07ae6f1.png)
 
 <h1 align="center">All Jobs</h1>
 
