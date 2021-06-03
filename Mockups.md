@@ -1,3 +1,10 @@
+![image](https://user-images.githubusercontent.com/56133783/120604055-48175c00-c46a-11eb-9a5d-652b52acc3b5.png)
+
+![image](https://user-images.githubusercontent.com/56133783/120604159-5feee000-c46a-11eb-9df6-3ff26ace6998.png)
+
+![image](https://user-images.githubusercontent.com/56133783/120604357-9c224080-c46a-11eb-8f2c-4171c6ec2def.png)
+
+
 <h1 align="center">Home </h1>
 
 ![Home](https://user-images.githubusercontent.com/56133783/120437117-62373880-c39d-11eb-9f37-27810188e3df.png)
