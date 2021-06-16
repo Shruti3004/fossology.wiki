@@ -11,7 +11,6 @@
 |-- public <br>
 |-- src  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- api //  lists all the API functions <br>
-        |-- plugins.js<br>
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- assets // contains all static assets like images<br>
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [+] images<br>
         &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- [+] fonts<br>
