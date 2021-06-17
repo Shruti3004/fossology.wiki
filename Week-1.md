@@ -7,7 +7,7 @@
 * Finalized the architecture of the codebase.
 * Created a pull request for the basic folder structure.
 
-# Folder Structure
+### Folder Structure
 |-- public <br>
 |-- src  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- api //  lists all the API functions <br>
