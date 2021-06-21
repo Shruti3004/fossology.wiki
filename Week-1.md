@@ -30,3 +30,10 @@
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- App.js<br>
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- index.js // entrypoint<br>
 |-- package.json
+
+
+Web application architecture defines the interactions between applications, middleware systems, and databases to ensure multiple applications can work together. 
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/56133783/122704264-f267ef80-d270-11eb-806e-da4b593ec1c3.png"/>
+</p>
+
