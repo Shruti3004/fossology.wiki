@@ -26,7 +26,6 @@
 * Added the fonts and updated the existing code classes with the new font style.
 
 ### Detailed Explanation
-Web application architecture defines the interactions between applications, middleware systems, and databases to ensure multiple applications can work together.
 <p align="center">
    <img src="https://user-images.githubusercontent.com/56133783/122836220-783a7800-d30f-11eb-8838-86aad04421ad.png">
 </p>
