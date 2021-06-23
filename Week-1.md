@@ -9,6 +9,9 @@
 
 ### Detailed Explanation
 Web application architecture defines the interactions between applications, middleware systems, and databases to ensure multiple applications can work together.
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/56133783/122704264-f267ef80-d270-11eb-806e-da4b593ec1c3.png"/>
+</p>
 
 
 #### Folder Structure
@@ -49,7 +52,7 @@ Web application architecture defines the interactions between applications, midd
     * global.css: It consists of all the default css such as spacing.
 
 #### Wireframes
-Every project starts with a clear vision. Hence our first step was to  design the user interface, taking reference from modern web apps. 
+Every project starts with a clear vision. Hence our first step was to  design the user interface, taking reference from modern web apps.
 A good interface design should be attractive. It means that the use of that interface is enjoyable. The design should include cool user-friendly features with visual appeal. Clarity is the most important characteristic of our user interface design.
 We have prepared many prototypes and low as well as high fidelity wireframes for FOSSology.
 
