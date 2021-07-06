@@ -9,6 +9,13 @@
 * Created the custom component for Alert and Tooltip.
 * Replaced the login alert with the custom component.
 * Added the prototype for the browse page.
+* Added the delete Uploads page. Created the getFolders page from where it is fetching all the folders. Created the organizeUploads which contains deleteUploadFile and getUploadsById.
+* Added the move or copy page in the organize/uploads.
+* Added the additional information for the components.
+* Added the fossology website target attribute, updated the Move Folder title, updated the styling of search page.
+
+
+
 
 ### Detailed Explanation
 <p align="center">
@@ -35,6 +42,15 @@
 <p align="center">
    <img src="https://user-images.githubusercontent.com/56133783/124053248-82f6ba80-da3d-11eb-96fc-dfbf50953dc6.png"/>
 </p>
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/56133783/124341405-b53d1f00-dbd9-11eb-86cb-8218e5e8a0e9.png"/>
+</p>
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/56133783/124341407-b706e280-dbd9-11eb-9b61-76ec99ac8e65.png"/>
+</p>
+<p align="center">
+   <img src="https://user-images.githubusercontent.com/56133783/124209442-2eb80d00-db07-11eb-8859-9d79ec9c1ac7.png"/>
+</p>
 
 #### Contributions
 
@@ -45,3 +61,7 @@
 * [Widgets for the helper messages to improve the UX](https://github.com/fossology/FOSSologyUI/issues/44)
 * [feat(ui): added the custom component for alert and tooltip](https://github.com/fossology/FOSSologyUI/pull/47)
 * [feat(browse): Added the prototype for the uploads page](https://github.com/fossology/FOSSologyUI/pull/53)
+* [feat(upload): added the delete uploads page](https://github.com/fossology/FOSSologyUI/pull/48)
+* [ feat(moveUpload): Added the move upload or copy upload page](https://github.com/fossology/FOSSologyUI/pull/62)
+* [ feat(tooltip): added the extra information](https://github.com/fossology/FOSSologyUI/pull/59)
+* [ fix(ui): fixed the bugs in search, overview, create folder page](https://github.com/fossology/FOSSologyUI/pull/65)
