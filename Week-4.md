@@ -11,8 +11,8 @@
 * Added the prototype for the browse page.
 * Added the delete Uploads page. Created the getFolders page from where it is fetching all the folders. Created the organizeUploads which contains deleteUploadFile and getUploadsById.
 * Added the move or copy page in the organize/uploads.
-* Added the additional information for the components.
-* Added the fossology website target attribute, updated the Move Folder title, updated the styling of search page.
+* Added the additional information for the components with Tooltip widget.
+* Added the fossology website target attribute, updated the Move Folder title and updated the styling of search page.
 
 
 
