@@ -8,6 +8,7 @@
 * On creating the upload, we are simultaneously doing three processes, creating the upload and checking that it got unpacked or not, and scheduling the analysis.
 * Created the custom component for Alert and Tooltip.
 * Replaced the login alert with the custom component.
+* Added all the pages for the routes and linked them.
 * Added the prototype for the browse page.
 * Added the delete Uploads page. Created the getFolders page from where it is fetching all the folders. Created the organizeUploads which contains deleteUploadFile and getUploadsById.
 * Added the move or copy page in the organize/uploads.
@@ -64,6 +65,7 @@
 * [Widgets for the helper messages to improve the UX](https://github.com/fossology/FOSSologyUI/issues/44)
 * [feat(ui): added the custom component for alert and tooltip](https://github.com/fossology/FOSSologyUI/pull/47)
 * [feat(browse): Added the prototype for the uploads page](https://github.com/fossology/FOSSologyUI/pull/53)
+* [fix(routes): added the routes for all pages](https://github.com/fossology/FOSSologyUI/pull/57)
 * [feat(upload): added the delete uploads page](https://github.com/fossology/FOSSologyUI/pull/48)
 * [ feat(moveUpload): Added the move upload or copy upload page](https://github.com/fossology/FOSSologyUI/pull/62)
 * [ feat(tooltip): added the extra information](https://github.com/fossology/FOSSologyUI/pull/59)
